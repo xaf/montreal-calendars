@@ -5426,5 +5426,212 @@
     "created_at": "2026-12-24T23:50:53+00:00",
     "updated_at": "2026-12-24T23:50:53+00:00",
     "last_day": "2027-01-04T00:00:00-05:00"
+  },
+  {
+    "title": "Open swim for adults (ages 16 and over)",
+    "weekday": 2,
+    "start_time": [
+      12,
+      0
+    ],
+    "end_time": [
+      15,
+      25
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For adults (Ages 16 and over)",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-05T00:00:00-05:00",
+    "start_datetime": "2027-01-05T12:00:00+00:00",
+    "end_datetime": "2027-01-05T15:25:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for adults (ages 16 and over)",
+    "weekday": 3,
+    "start_time": [
+      12,
+      0
+    ],
+    "end_time": [
+      15,
+      25
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For adults (Ages 16 and over)",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-06T00:00:00-05:00",
+    "start_datetime": "2027-01-06T12:00:00+00:00",
+    "end_datetime": "2027-01-06T15:25:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for everyone",
+    "weekday": 3,
+    "start_time": [
+      17,
+      0
+    ],
+    "end_time": [
+      19,
+      55
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For everyone",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-06T00:00:00-05:00",
+    "start_datetime": "2027-01-06T17:00:00+00:00",
+    "end_datetime": "2027-01-06T19:55:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for adults (ages 16 and over)",
+    "weekday": 4,
+    "start_time": [
+      12,
+      0
+    ],
+    "end_time": [
+      15,
+      25
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For adults (Ages 16 and over)",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-07T00:00:00-05:00",
+    "start_datetime": "2027-01-07T12:00:00+00:00",
+    "end_datetime": "2027-01-07T15:25:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for the transgender community",
+    "weekday": 4,
+    "start_time": [
+      18,
+      0
+    ],
+    "end_time": [
+      19,
+      55
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For the transgender community",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-07T00:00:00-05:00",
+    "start_datetime": "2027-01-07T18:00:00+00:00",
+    "end_datetime": "2027-01-07T19:55:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for everyone",
+    "weekday": 5,
+    "start_time": [
+      17,
+      0
+    ],
+    "end_time": [
+      19,
+      55
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For everyone",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-08T00:00:00-05:00",
+    "start_datetime": "2027-01-08T17:00:00+00:00",
+    "end_datetime": "2027-01-08T19:55:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for adults (ages 16 and over)",
+    "weekday": 6,
+    "start_time": [
+      9,
+      0
+    ],
+    "end_time": [
+      10,
+      55
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For adults (Ages 16 and over)",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-09T00:00:00-05:00",
+    "start_datetime": "2027-01-09T09:00:00+00:00",
+    "end_datetime": "2027-01-09T10:55:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for everyone",
+    "weekday": 6,
+    "start_time": [
+      11,
+      0
+    ],
+    "end_time": [
+      13,
+      55
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For everyone",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-09T00:00:00-05:00",
+    "start_datetime": "2027-01-09T11:00:00+00:00",
+    "end_datetime": "2027-01-09T13:55:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
+  },
+  {
+    "title": "Open swim for the transgender community",
+    "weekday": 6,
+    "start_time": [
+      15,
+      0
+    ],
+    "end_time": [
+      15,
+      55
+    ],
+    "period_start": "2027-01-04T00:00:00-05:00",
+    "period_end": "2027-06-19T00:00:00-04:00",
+    "section": "For the transgender community",
+    "notice": null,
+    "notice_details": null,
+    "first_day": "2027-01-09T00:00:00-05:00",
+    "start_datetime": "2027-01-09T15:00:00+00:00",
+    "end_datetime": "2027-01-09T15:55:00+00:00",
+    "created_at": "2026-12-28T01:52:03+00:00",
+    "updated_at": "2026-12-28T01:52:03+00:00",
+    "last_day": "2027-06-19T00:00:00-04:00"
   }
 ]
